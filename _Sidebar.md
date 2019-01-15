@@ -1,4 +1,4 @@
-## Weather API (Dark Sky) + Pi Sense HAT
+## Dark Sky Weather API
 
 - [Introduction](Home)
 - [Getting Started](Getting-Started)
