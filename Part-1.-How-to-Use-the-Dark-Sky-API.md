@@ -16,7 +16,7 @@ for example, to get the weather in Boston, first get the latitude and longitude 
 
 * https://api.darksky.net/forecast/0123456789abcdef9876543210fedcba/42.3601,-71.0589
 
-Let's look at what is returned (you will have to place your Dark Sky API key in the above link):
+Let's look at what is returned (you will have to place your Dark Sky API key in the above link and you can pretty it up using a JSON formatter like this [one](https://jsonformatter.curiousconcept.com)):
 
 ```
 {  
