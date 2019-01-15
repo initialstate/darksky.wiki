@@ -4,4 +4,4 @@ Dark Sky (https://darksky.net/) specializes in weather forecasting and visualiza
 
 Temperature, dew point, wind gust, humidity, precipitation, pressure, UV index, ... all easily available for wherever we want, whenever we want. Let's learn how to use Dark Sky's super-simple API.
 
-[Part 1: How to Use the Dark Sky API >>](Part-1.-How-to-Use-the-Dark-Sky-API)
+[Getting Started >>](Getting-Started)
