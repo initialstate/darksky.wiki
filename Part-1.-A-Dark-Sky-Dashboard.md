@@ -46,4 +46,8 @@ This script is going to do a bit more than just read the weather data and send i
 
 Go to your Initial State account and look at your data. The screenshot of the dashboard above was taken after a month of data collection running at 15 minute intervals. You can edit your dashboard by changing chart types with the cog icon in the top right corner of each tile and by right-clicking on a tile to resize/move it around.
 
+If you want to use the dashboard layout above as your dashboard, you can import this layout into your data bucket by following the instructions at https://init.st/gp9dt8h .
+
+The public share URL for this dashboard is https://go.init.st/0hw08py .
+
 [<< Part 1: Initial State](Part-1.-Initial-State)
