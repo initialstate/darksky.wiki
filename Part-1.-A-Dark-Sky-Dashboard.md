@@ -5,7 +5,7 @@ https://github.com/initialstate/wunderground-sensehat/blob/master/darksky.py. Th
 
 You can either copy this script to your Pi, or access it through the Github repository that we cloned earlier. You can do this by changing into your wunderground-sensehat directory by typing:
 
-    $ cd wunderground-sensehat
+    $ cd darksky
 
 From here, you'll be able to access the python file that we'll run to create our weather dashboard.
 
