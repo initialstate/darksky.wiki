@@ -19,7 +19,7 @@ Hit enter and you’ll see this information:
     Checking connectivity... done.
 
 
-Once you see this then congrats, you’ve successfully cloned the Github Repo and have all of the necessary files to build your Super Weather Station.
+Once you see this then congrats, you’ve successfully cloned the Github Repo and have all of the necessary files to build this project.
 
 Before we move onto the next step, let’s take some time to explore around this directory and learn a few basic command line commands.
 
@@ -41,7 +41,7 @@ Let’s type ls again to see what files we’ve installed on our pi.
 
      README.md  darksky.py ...
 
-Here we see the we’ve got our readme document, and several python files. Let’s take a look at darksky.py. Instead of jumping into the file w/ the cd command like we did for directory’s, we’re going to use the nano command. The nano command allows us to open up the nano text editor where we have all of our python code for each segment of this project.
+Here we see the we’ve got our readme document and python files. Let’s take a look at darksky.py. Instead of jumping into the file w/ the cd command like we did for directory’s, we’re going to use the nano command. The nano command allows us to open up the nano text editor where we have all of our python code for each segment of this project.
 
 Go ahead and type
 
