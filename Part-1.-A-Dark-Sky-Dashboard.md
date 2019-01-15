@@ -49,4 +49,4 @@ Go to your Initial State account and look at your data. The screenshot of the da
 
 The next step in this project is to start collecting weather data from our own sensors.
 
-[<< Part 1: Initial State](Part-1.-Initial-State) - [Part 2: Sense HAT >>](Part-2.-Sense-HAT)
+[<< Part 1: Initial State](Part-1.-Initial-State)
