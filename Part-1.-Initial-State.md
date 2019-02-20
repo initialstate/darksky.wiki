@@ -4,7 +4,7 @@ We want to stream all of our weather data to a cloud service and have that servi
 Go to [https://iot.app.initialstate.com](https://iot.app.initialstate.com?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20Wunderground%20-%20%5BSU%5D%20-%20Sign%20up%20for%20account) and create a new account.
 
 ### Step 2: Install the ISStreamer
-Install the Initial State Python module onto your Raspberry Pi:
+Install the Initial State Python module onto your Raspberry Pi.
 
 At a command prompt (don’t forget to SSH into your Pi first), run the following command:
 
@@ -57,9 +57,9 @@ Let’s take a look at the example script that was created.
 $ nano is_example.py
 ```
 
-On line 15, you will see a line that starts with `streamer = Streamer(bucket_ ...`. This lines creates a new data bucket named “Python Stream Example” and is associated with your account. This association happens because of the `access_key=”...”` parameter on that same line. That long series of letters and numbers is your Initial State account access key. If you go to your Initial State account in your web browser, click on your username in the top right, then go to “my account”, you will find that same access key at the bottom of the page under “Streaming Access Keys”.
+On line 15, you will see a line that starts with `streamer = Streamer(bucket_ ...`. This lines creates a new data bucket named “Python Stream Example” and is associated with your account. This association happens because of the `access_key=”...”` parameter on that same line. That long series of letters and numbers is your Initial State account access key. If you go to your Initial State account in your web browser, click on your username in the top right, then go to “my settings”, you will find that same access key at the bottom of the page under “Streaming Access Keys”.
 
-![Access Keys](https://github.com/InitialState/beerfridge/wiki/img/access-keys.png)
+<img width="816" alt="access key" src="https://user-images.githubusercontent.com/43038812/53099729-f8f0cb80-34eb-11e9-9585-326748de392f.png">
 
 Every time you create a data stream, that access key will direct that data stream to your account (so don’t share your key with anyone).
 
@@ -73,11 +73,7 @@ $ python is_example.py
 ### Step 6: Profit
 Go back to your Initial State account in your web browser. A new data bucket called “Python Stream Example” should have shown up on the left in your log shelf (you may have to refresh the page). Click on this bucket and then click on the Waves icon to view the test data.
 
-![Example Stream Screenshot](https://github.com/InitialState/beerfridge/wiki/img/example-stream.png)
-
-You will want to step through the Waves tutorial to familiarize yourself with how to use this data visualization tool. Next, view the data in Tiles to see this same data in dashboard form. 
-
-![Example Stream Screenshot](https://github.com/InitialState/beerfridge/wiki/img/example-stream-tiles.png)
+<img width="1659" alt="python streamer tiles" src="https://user-images.githubusercontent.com/43038812/53099797-25a4e300-34ec-11e9-8ae1-295490e525ab.png">
 
 You are now ready to start streaming real data from Dark Sky and more.
 
