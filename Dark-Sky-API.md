@@ -1664,4 +1664,4 @@ Let's look at what is returned (you will have to place your Dark Sky API key in 
 
 Look at all of that glorious weather data. We just need to make a script to parse it, then ship it to a web-based dashboard. First, let's setup the destination for our data -> Initial State.
 
-[<< Getting Started](Getting-Started) - [Part 1: Initial State >>](Part-1.-Initial-State)
+[<< Getting Started](Getting-Started) - [Initial State >>](Initial-State)
