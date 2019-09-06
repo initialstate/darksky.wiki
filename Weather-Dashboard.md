@@ -1,1 +1,9 @@
 ![Dark Sky Dashboard](https://github.com/InitialState/darksky/wiki/img/darksky_dashboard.jpg)
+
+Go to your Initial State account and look at your data. The screenshot of the dashboard above was taken after a month of data collection running at 15 minute intervals. You can edit your dashboard by changing chart types with the cog icon in the top right corner of each tile and by right-clicking on a tile to resize/move it around.
+
+If you want to use the dashboard layout above as your dashboard, you can import this layout into your data bucket by following the instructions [here](https://support.initialstate.com/hc/en-us/articles/360002802952-Import-a-Layout-from-Another-Data-Bucket?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20Dark%20Sky%20API%20-%20%5BPV%5D%20-%20import%20view). The public share URL for this dashboard is [https://go.init.st/0hw08py](https://init.st/gp9dt8h?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20Dark%20Sky%20API%20-%20%5BSU%5D%20-%20import%20view).
+
+You can also [add a background image](https://support.initialstate.com/hc/en-us/articles/360031958212-Add-a-Tiles-Dashboard-Background-Image?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20Dark%20Sky%20API%20-%20%5BPV%5D%20-%20background%20image) to your dashboard. The below image is a custom background we created and can be found on our [dashboard design template page](https://support.initialstate.com/hc/en-us/articles/360032353131-Dashboard-Design-Templates). You can import this layout by following the instructions [here](https://support.initialstate.com/hc/en-us/articles/360031958212-Add-a-Tiles-Dashboard-Background-Image).
+
+<img width="1187" alt="Screen Shot 2019-09-06 at 12 06 25 PM" src="https://user-images.githubusercontent.com/43038812/64446579-c761db00-d09e-11e9-93d6-924b06f14d64.png">
