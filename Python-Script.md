@@ -1,6 +1,4 @@
-![Dark Sky Dashboard](https://github.com/InitialState/darksky/wiki/img/darksky_dashboard.jpg)
-
-Now for the fun part. We are ready to start using the Dark Sky API to create a weather dashboard and capture the weather history for wherever we choose.  To do this, we are going to use the Python script:
+We are ready to start using the Dark Sky API to create a weather dashboard and capture the weather history for wherever we choose. To do this, we are going to use the Python script found at
 https://github.com/initialstate/darksky/blob/master/darksky.py. This script simply calls the Dark Sky API using your API key and retrieves the weather information on a specified time interval. It also streams that data to your Initial State account, which will allow you to create a Dark Sky weather dashboard.
 
 You can either copy this script to your Pi, or access it through the Github repository that we cloned earlier. You can do this by changing into your wunderground-sensehat directory by typing:
@@ -43,11 +41,5 @@ $ nohup python darksky.py &
 ```
 
 This script is going to do a bit more than just read the weather data and send it to Initial State. This script is going to take advantage of the emoji support built into Initial State's tools to make the dashboard a bit more sexy. You can see the logic used to take the weather status from the currently -> icon and convert it to an emoji token in the weather_icon function. Something similar happens for the moon phase in the moon_icon function and wind direction in the wind_dir_icon function.
-
-Go to your Initial State account and look at your data. The screenshot of the dashboard above was taken after a month of data collection running at 15 minute intervals. You can edit your dashboard by changing chart types with the cog icon in the top right corner of each tile and by right-clicking on a tile to resize/move it around.
-
-If you want to use the dashboard layout above as your dashboard, you can import this layout into your data bucket by following the instructions at [https://init.st/gp9dt8h](https://go.init.st/0hw08py?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20Dark%20Sky%20API%20-%20%5BSU%5D%20-%20public%20dashboard).
-
-The public share URL for this dashboard is [https://go.init.st/0hw08py](https://init.st/gp9dt8h?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20Dark%20Sky%20API%20-%20%5BSU%5D%20-%20import%20view).
 
 [<< Initial State](Initial-State) - [Weather Dashboard >>](Weather-Dashboard)
