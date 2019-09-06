@@ -50,4 +50,4 @@ If you want to use the dashboard layout above as your dashboard, you can import 
 
 The public share URL for this dashboard is [https://go.init.st/0hw08py](https://init.st/gp9dt8h?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20Dark%20Sky%20API%20-%20%5BSU%5D%20-%20import%20view).
 
-[<< Initial State](Initial-State)
+[<< Initial State](Initial-State) - [Weather Dashboard >>](Weather-Dashboard)
