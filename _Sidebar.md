@@ -4,4 +4,5 @@
 - [Getting Started](Getting-Started)
 - [Dark Sky API](Dark-Sky-API)
 - [Initial State](Initial-State)
-- [A Dark Sky Dashboard](A-Dark-Sky-Dashboard)
+- [Python Script](Python-Script)
+- [Weather Dashboard](Weather-Dashboard)
