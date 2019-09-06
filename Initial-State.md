@@ -77,4 +77,4 @@ Go back to your Initial State account in your web browser. A new data bucket cal
 
 You are now ready to start streaming real data from Dark Sky and more.
 
-[<< Dark Sky API](Dark-Sky-API) - [A Dark Sky Dashboard >>](A-Dark-Sky-Dashboard)
+[<< Dark Sky API](Dark-Sky-API) - [Python Script >>](Python-Script)
